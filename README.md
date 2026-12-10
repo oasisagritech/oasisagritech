@@ -42,6 +42,12 @@ Website: [oasisagritech.org](https://oasisagritech.org) · Contact: info@oasisag
 | [SolarDry](https://oasisagritech.org/products/solardry/) | Solar drying of tomatoes, dates and herbs | Concept | [oasis-solardry](https://github.com/oasisagritech/oasis-solardry) |
 | [FreshLoop](https://oasisagritech.org/products/freshloop/) | Produce store ordering, markdowns and zero-waste processing | Concept | [oasis-freshloop](https://github.com/oasisagritech/oasis-freshloop) |
 | [Drumline](https://oasisagritech.org/products/drumline/) | Insect vibration listening | Concept · software lab working | [oasis-drumline](https://github.com/oasisagritech/oasis-drumline) |
+| [Canopy Spectrum](https://oasisagritech.org/products/canopy-spectrum/) | Plant senses · light | Concept · software tested on synthetic data | [oasis-canopy-spectrum](https://github.com/oasisagritech/oasis-canopy-spectrum) |
+| [Leaf Headspace](https://oasisagritech.org/products/leaf-headspace/) | Plant senses · smell | Concept · software tested on synthetic data | [oasis-leaf-headspace](https://github.com/oasisagritech/oasis-leaf-headspace) |
+| [Tray Brush](https://oasisagritech.org/products/tray-brush/) | Plant senses · touch | Concept · software tested on synthetic data | [oasis-tray-brush](https://github.com/oasisagritech/oasis-tray-brush) |
+| [Leaf Vibration](https://oasisagritech.org/products/leaf-vibration/) | Plant senses · vibration | Concept · software tested on synthetic data | [oasis-leaf-vibration](https://github.com/oasisagritech/oasis-leaf-vibration) |
+| [Shoot Angle](https://oasisagritech.org/products/shoot-angle/) | Plant senses · gravity | Concept · software tested on synthetic data | [oasis-shoot-angle](https://github.com/oasisagritech/oasis-shoot-angle) |
+| [Drought History](https://oasisagritech.org/products/drought-history/) | Plant senses · memory | Concept · software tested on synthetic data | [oasis-drought-history](https://github.com/oasisagritech/oasis-drought-history) |
 
 ## Shared tools
 
