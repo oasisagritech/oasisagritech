@@ -48,6 +48,15 @@ Website: [oasisagritech.org](https://oasisagritech.org) · Contact: info@oasisag
 | [Leaf Vibration](https://oasisagritech.org/products/leaf-vibration/) | Plant senses · vibration | Concept · software tested on synthetic data | [oasis-leaf-vibration](https://github.com/oasisagritech/oasis-leaf-vibration) |
 | [Shoot Angle](https://oasisagritech.org/products/shoot-angle/) | Plant senses · gravity | Concept · software tested on synthetic data | [oasis-shoot-angle](https://github.com/oasisagritech/oasis-shoot-angle) |
 | [Drought History](https://oasisagritech.org/products/drought-history/) | Plant senses · memory | Concept · software tested on synthetic data | [oasis-drought-history](https://github.com/oasisagritech/oasis-drought-history) |
+| [XylemPop](https://oasisagritech.org/products/xylempop/) | Acoustic emission from drought-stressed stems | Concept | [oasis-xylempop](https://github.com/oasisagritech/oasis-xylempop) |
+| [StemVolt](https://oasisagritech.org/products/stemvolt/) | Stem bio-potential and weather | Concept | [oasis-stemvolt](https://github.com/oasisagritech/oasis-stemvolt) |
+| [TurgorClip](https://oasisagritech.org/products/turgorclip/) | Leaf water status | Concept | [oasis-turgorclip](https://github.com/oasisagritech/oasis-turgorclip) |
+| [FluoroLeaf](https://oasisagritech.org/products/fluoroleaf/) | Leaf chlorophyll fluorescence | Concept | [oasis-fluoroleaf](https://github.com/oasisagritech/oasis-fluoroleaf) |
+| [RhizoGrid](https://oasisagritech.org/products/rhizogrid/) | Root-zone soil potential | Concept | [oasis-rhizogrid](https://github.com/oasisagritech/oasis-rhizogrid) |
+
+## Printable parts
+
+[3D designs](https://oasisagritech.org/designs/): OpenSCAD source and STL files you can turn in the browser. CAD only, not yet printed or fit-checked.
 
 ## Shared tools
 
