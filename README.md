@@ -4,7 +4,7 @@ Open sensing instruments and field studies for farms in Egypt: livestock, poultr
 
 **None of these instruments has finished a field trial yet.** Each page says what it measures, how far it has got and what it cannot tell you.
 
-Website: [oasisagritech.org](https://oasisagritech.org) · Contact: info@oasisagritech.org · Based in Canada and Egypt
+Website: [oasisagritech.org](https://oasisagritech.org) · Contact: info@oasisagritech.org · 977 Rue Saint-Antoine Ouest, #405, Montréal (Québec) H3C 1A6, Canada, with a field programme in Egypt
 
 ## Parts specified (hardware listed, not yet built)
 
