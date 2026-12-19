@@ -4,7 +4,7 @@ Open sensing instruments and field studies for farms in Egypt: livestock, poultr
 
 **None of these instruments has finished a field trial yet.** Each page says what it measures, how far it has got and what it cannot tell you.
 
-Website: [oasisagritech.org](https://oasisagritech.org) · Contact: info@oasisagritech.org · 977 Rue Saint-Antoine Ouest, #405, Montréal (Québec) H3C 1A6, Canada, with a field programme in Egypt
+Website: [oasisagritech.org](https://oasisagritech.org) · X: [@oasisagritech](https://x.com/oasisagritech) · Contact: info@oasisagritech.org · 977 Rue Saint-Antoine Ouest, #405, Montréal (Québec) H3C 1A6, Canada, with a field programme in Egypt
 
 ## Parts specified (hardware listed, not yet built)
 
@@ -49,6 +49,7 @@ Website: [oasisagritech.org](https://oasisagritech.org) · Contact: info@oasisag
 | [Shoot Angle](https://oasisagritech.org/products/shoot-angle/) | Plant senses · gravity | Concept · software tested on synthetic data | [oasis-shoot-angle](https://github.com/oasisagritech/oasis-shoot-angle) |
 | [Drought History](https://oasisagritech.org/products/drought-history/) | Plant senses · memory | Concept · software tested on synthetic data | [oasis-drought-history](https://github.com/oasisagritech/oasis-drought-history) |
 | [XylemPop](https://oasisagritech.org/products/xylempop/) | Acoustic emission from drought-stressed stems | Concept | [oasis-xylempop](https://github.com/oasisagritech/oasis-xylempop) |
+| [PhytoListen](https://oasisagritech.org/products/phytolisten/) | Airborne ultrasonic clicks from stressed plants | Concept | [oasis-phytolisten](https://github.com/oasisagritech/oasis-phytolisten) |
 | [StemVolt](https://oasisagritech.org/products/stemvolt/) | Stem bio-potential and weather | Concept | [oasis-stemvolt](https://github.com/oasisagritech/oasis-stemvolt) |
 | [TurgorClip](https://oasisagritech.org/products/turgorclip/) | Leaf water status | Concept | [oasis-turgorclip](https://github.com/oasisagritech/oasis-turgorclip) |
 | [FluoroLeaf](https://oasisagritech.org/products/fluoroleaf/) | Leaf chlorophyll fluorescence | Concept | [oasis-fluoroleaf](https://github.com/oasisagritech/oasis-fluoroleaf) |
