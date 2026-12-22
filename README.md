@@ -66,3 +66,7 @@ Website: [oasisagritech.org](https://oasisagritech.org) · X: [@oasisagritech](h
 ## Licences
 
 Software is MIT. Hardware designs are CERN-OHL-P-2.0 and documentation is CC BY 4.0 where a repository says so. Each release is archived on Zenodo with a DOI; see the citation file in each repository.
+
+## Sister sites and author
+
+[Oasis Biochar](https://oasisbiochar.org/) · [Oasis AgriTrade](https://oasisagritrade.com/) · [Egyptian Agricultural Renaissance](https://nilerenaissance.com/) · [Hicham Haddad on ORCID](https://orcid.org/0009-0006-3958-1190)
